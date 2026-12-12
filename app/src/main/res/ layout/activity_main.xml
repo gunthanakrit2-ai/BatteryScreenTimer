@@ -10,7 +10,7 @@
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="สถิติการใช้งานตั้งแต่ชาร์จเต็ม 100%"
+        android:text="Screen Time and Battery"
         android:textColor="#AAAAAA"
         android:textSize="16sp"
         android:layout_marginBottom="24dp" />
@@ -26,7 +26,7 @@
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="เวลาเปิดหน้าจอสะสม (Screen On)"
+            android:text="Screen On Time"
             android:textColor="#4CAF50"
             android:textSize="14sp" />
 
@@ -34,7 +34,7 @@
             android:id="@+id/tvScreenTime"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="0 ชั่วโมง 0 นาที 0 วินาที"
+            android:text="0 hr 0 min 0 sec"
             android:textColor="#FFFFFF"
             android:textSize="26sp"
             android:textStyle="bold"
@@ -52,7 +52,7 @@
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="แบตเตอรี่ที่ใช้ไป"
+            android:text="Battery Used"
             android:textColor="#FF9800"
             android:textSize="14sp" />
 
@@ -60,7 +60,7 @@
             android:id="@+id/tvBatteryUsed"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="ใช้ไป 0% (คงเหลือ 100%)"
+            android:text="Used 0% (Left 100%)"
             android:textColor="#FFFFFF"
             android:textSize="22sp"
             android:textStyle="bold"
@@ -70,7 +70,7 @@
             android:id="@+id/tvLastReset"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="เริ่มนับรอบล่าสุด: ยังไม่มีข้อมูล"
+            android:text="Last reset: None"
             android:textColor="#888888"
             android:textSize="13sp"
             android:layout_marginTop="8dp" />
@@ -80,7 +80,7 @@
         android:id="@+id/btnReset"
         android:layout_width="match_parent"
         android:layout_height="54dp"
-        android:text="รีเซ็ตตัวนับใหม่ด้วยตนเอง"
+        android:text="Reset Timer"
         android:backgroundTint="#333333"
         android:textColor="#FFFFFF" />
 
@@ -89,7 +89,7 @@
         android:layout_width="match_parent"
         android:layout_height="54dp"
         android:layout_marginTop="12dp"
-        android:text="อนุญาตให้ทำงานเบื้องหลัง (สำคัญ)"
+        android:text="Allow Background"
         android:backgroundTint="#1976D2"
         android:textColor="#FFFFFF" />
 
